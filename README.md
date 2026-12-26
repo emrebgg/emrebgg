@@ -16,7 +16,6 @@ I am a 4th-year Computer Engineering student at Kocaeli Health and Technology Un
 
 - Co-founder and backend developer of [**Kazanımplus**](https://kazanimplus.com), a live SaaS platform for teachers in Türkiye
 - Contributor to [**CodeJury**](https://github.com/VisusVision/CodeJury), an open-source multi-agent platform that evaluates programming assignments
-- AI Development Intern at **Keensafe**, working remotely
 
 ## Featured Projects
 
@@ -34,7 +33,7 @@ I am a 4th-year Computer Engineering student at Kocaeli Health and Technology Un
 
 | Role | Company | Period |
 | --- | --- | --- |
-| AI Development Intern | Keensafe, United Kingdom (Remote) | Jul 2026 – Present |
+| AI Development Intern | Keensafe, United Kingdom (Remote) | Jul 2026 – Nov 2026 |
 | Software Developer Intern | TRtek Medical Software, Kocaeli | Jun 2026 – Jul 2026 |
 | IT Intern | Kocaeli Kaya, Kocaeli | Jun 2025 – Jul 2025 |
 | Cybersecurity Intern | ÖLÇSAN, Türkiye | Jun 2024 – Jul 2024 |

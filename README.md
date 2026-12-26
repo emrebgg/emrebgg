@@ -33,7 +33,7 @@ I am a 4th-year Computer Engineering student at Kocaeli Health and Technology Un
 
 | Role | Company | Period |
 | --- | --- | --- |
-| AI Development Intern | Keensafe, United Kingdom (Remote) | Jul 2026 – Nov 2026 |
+| Cybersecurity Intern | Keensafe, United Kingdom (Remote) | Jul 2026 – Nov 2026 |
 | Software Developer Intern | TRtek Medical Software, Kocaeli | Jun 2026 – Jul 2026 |
 | IT Intern | Kocaeli Kaya, Kocaeli | Jun 2025 – Jul 2025 |
 | Cybersecurity Intern | ÖLÇSAN, İstanbul (Remote) | Jun 2024 – Jul 2024 |

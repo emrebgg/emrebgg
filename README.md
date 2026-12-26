@@ -36,7 +36,7 @@ I am a 4th-year Computer Engineering student at Kocaeli Health and Technology Un
 | AI Development Intern | Keensafe, United Kingdom (Remote) | Jul 2026 – Nov 2026 |
 | Software Developer Intern | TRtek Medical Software, Kocaeli | Jun 2026 – Jul 2026 |
 | IT Intern | Kocaeli Kaya, Kocaeli | Jun 2025 – Jul 2025 |
-| Cybersecurity Intern | ÖLÇSAN, Türkiye | Jun 2024 – Jul 2024 |
+| Cybersecurity Intern | ÖLÇSAN, İstanbul (Remote) | Jun 2024 – Jul 2024 |
 
 At TRtek I built OpsDesk AI and an email marketing application with .NET 8, Angular, PostgreSQL and Hangfire, taking both from requirements analysis to delivery.
 
@@ -62,7 +62,7 @@ At TRtek I built OpsDesk AI and an email marketing application with .NET 8, Angu
 
 ## Education and Achievements
 
-- **BSc in Computer Engineering**, Kocaeli Health and Technology University, 2023 – Present (GPA 3.33 / 4.00)
+- **BSc in Computer Engineering**, Kocaeli Health and Technology University, 2023 – 2027, expected graduation June 2027 (GPA 3.33 / 4.00)
 - **TEKNOFEST 2025 semi-finalist**, Health Technologies, with FakeXposer
 - **Winner**, KOSTÜ Python League, Spring 2024
 - **Winner**, KOSTÜ Hackathon, Spring 2024
